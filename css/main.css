@@ -17,13 +17,13 @@ nav a,
 nav a:link,
 nav a:visited {
   text-align: center;
-  color: hsla(203, 23%, 42%, 0.95);
+  color: hsla(203, 97%, 26%, 0.95);
 }
 nav a:active,
 nav a:focus,
 nav a:hover {
-  color: hsla(203, 23%, 42%, 0.95);
-  border-bottom: 1px solid hsla(203, 23%, 42%, 0.95);
+  color: hsla(41, 81%, 38%, 0.95);
+  border-bottom: 1px solid hsla(203, 95%, 31%, 0.95);
 }
 
 .bg-1 {
@@ -36,16 +36,38 @@ nav a:hover {
 }
 
 img {
-  height: 30vh;
+  height: 23vh;
 }
+
+/* .profile {
+  max-width: 60%;
+  height: auto;
+} */
 
 .container {
   align-items: center;
-  width: 90vw;
+  width: 100vw;
   margin-top: 1rem;
   margin-bottom: 1rem;
   font-size: 1rem;
   display: grid;
+}
+
+.card-deck {
+  display: flex;
+  padding: 0.3em;
+}
+
+.card {
+  padding: 0.3em;
+  border-radius: 0.5em;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2);
+  transition: box-shadow 0.3s; /* Smooth transition on hover */
+  border-radius: 5px;
+}
+
+.card:hover {
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
 }
 
 i {
